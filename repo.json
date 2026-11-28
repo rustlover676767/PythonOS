@@ -1,0 +1,15 @@
+{
+  "hello": {
+    "version": "0.1",
+    "description": "Sample test package, first ever",
+    "file": "hello.tar.gz"
+ },
+ 
+  "TUX": {
+    "version": "1.0",
+    "description": "Tux ASCII art in the terminal",
+    "file": "Tux.tar.gz"
+ }
+
+}
+
