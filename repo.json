@@ -1,0 +1,20 @@
+{
+  "hello": {
+    "version": "0.1",
+    "description": "Sample test package, first ever",
+    "file": "hello.tar.gz"
+ },
+ 
+  "tux": {
+    "version": "0",
+    "description": "the linux penguin ASCII art in terminal",
+    "file": "tux.tar.gz"
+ },
+ 
+  "PyFetch": {
+    "version": "1.0",
+    "description": "A fastfetch for this distro",
+    "file": "PyFetch.tar.gz"
+ }
+}
+
